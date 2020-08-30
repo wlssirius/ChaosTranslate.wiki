@@ -1,0 +1,1 @@
+Chaos Translate is an open source OCR and translation tool with GUI.
